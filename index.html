@@ -535,8 +535,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="#order" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="btn-shimmer inline-flex items-center justify-center gap-gutter-xs min-h-[40px] sm:min-h-[44px] px-3 sm:px-gutter-md md:px-gutter-lg py-1.5 sm:py-gutter-sm rounded-full bg-accent text-on-accent font-body text-[13px] sm:text-label-lg font-semibold whitespace-nowrap shrink-0 transition-transform duration-state-change hover:scale-[1.03] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
           <span data-design-text-token="label-lg">অর্ডার করুন</span>
         </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="নেভিগেশন মেনু খুলুন" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-primary border border-outline-variant/60 hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
       </div>
     </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden class="md:hidden pointer-events-auto max-w-6xl mx-auto mt-2 rounded-2xl bg-surface/95 backdrop-blur-md border border-primary/15 shadow-xl px-4 py-3 max-h-[calc(100dvh-6rem)] overflow-y-auto">
+      <div class="flex flex-col gap-1">
+        <a href="#collection" class="mobile-nav-link min-h-[44px] flex items-center px-3 rounded-xl font-label text-label-lg text-on-surface hover:bg-secondary-container hover:text-primary transition-colors">Our Honey</a>
+        <a href="#origin" class="mobile-nav-link min-h-[44px] flex items-center px-3 rounded-xl font-label text-label-lg text-on-surface hover:bg-secondary-container hover:text-primary transition-colors">Story</a>
+        <a href="#why" class="mobile-nav-link min-h-[44px] flex items-center px-3 rounded-xl font-label text-label-lg text-on-surface hover:bg-secondary-container hover:text-primary transition-colors">Quality</a>
+        <a href="#faq" class="mobile-nav-link min-h-[44px] flex items-center px-3 rounded-xl font-label text-label-lg text-on-surface hover:bg-secondary-container hover:text-primary transition-colors">FAQ</a>
+      </div>
+    </nav>
   </header>
 
   <main class="overflow-x-clip">
@@ -1021,24 +1034,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 <label class="flex flex-col gap-gutter-xs">
                   <span class="font-body text-title-md text-on-surface">নাম</span>
-                  <input id="order-name" type="text" required placeholder="আপনার পূর্ণ নাম" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                  <input id="order-name" type="text" required placeholder="আপনার পূর্ণ নাম" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-[16px] text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
                 </label>
 
                 <label class="flex flex-col gap-gutter-xs">
                   <span class="font-body text-title-md text-on-surface">মোবাইল নম্বর</span>
-                  <input id="order-phone" type="tel" inputmode="numeric" required placeholder="01XXXXXXXXX" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-label text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                  <input id="order-phone" type="tel" inputmode="numeric" required placeholder="01XXXXXXXXX" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-label text-[16px] text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
                 </label>
               </div>
 
               <label class="flex flex-col gap-gutter-xs">
                 <span class="font-body text-title-md text-on-surface">ঠিকানা</span>
-                <input id="order-address" type="text" required placeholder="বাসা, রোড, এলাকা ও জেলা" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <input id="order-address" type="text" required placeholder="বাসা, রোড, এলাকা ও জেলা" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-[16px] text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
               </label>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 <label class="flex flex-col gap-gutter-xs">
                   <span class="font-body text-title-md text-on-surface">পণ্যের ধরন</span>
-                  <select id="order-product" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                  <select id="order-product" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-[16px] text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
                     <option value="Sundarbans Honey">Sundarbans Honey (সুন্দরবন)</option>
                     <option value="Mustard Flower Honey">Mustard Flower Honey (সরিষা ফুল)</option>
                     <option value="Black Seed Flower Honey">Black Seed Flower Honey (কালোজিরা)</option>
@@ -1049,7 +1062,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
                 <label class="flex flex-col gap-gutter-xs">
                   <span class="font-body text-title-md text-on-surface">পরিমাণ</span>
-                  <select id="order-qty" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                  <select id="order-qty" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-[16px] text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
                     <option value="২৫০ গ্রাম (১ জার)">২৫০ গ্রাম (১ জার)</option>
                     <option value="৫০০ গ্রাম (১ জার)" selected>৫০০ গ্রাম (১ জার)</option>
                     <option value="১ কেজি (১ জার)">১ কেজি (১ জার)</option>
@@ -1207,6 +1220,62 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <script>
     (function () {
       const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 0. Mobile menu toggle & header-offset anchor scrolling
+      const siteHeader = document.getElementById('site-header');
+      const mobileMenuBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+
+      function setMobileMenuOpen(open) {
+        if (!mobileMenuBtn || !mobileDrawer) return;
+        mobileDrawer.hidden = !open;
+        mobileMenuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobileMenuBtn.setAttribute('aria-label', open ? 'নেভিগেশন মেনু বন্ধ করুন' : 'নেভিগেশন মেনু খুলুন');
+        if (mobileMenuIcon) mobileMenuIcon.textContent = open ? 'close' : 'menu';
+      }
+
+      function scrollToTarget(targetEl) {
+        if (!targetEl) return;
+        const headerH = siteHeader ? siteHeader.getBoundingClientRect().height : 72;
+        const y = targetEl.getBoundingClientRect().top + window.scrollY - headerH - 12;
+        window.scrollTo({ top: Math.max(0, y), behavior: prefersReduced ? 'auto' : 'smooth' });
+      }
+
+      if (mobileMenuBtn && mobileDrawer) {
+        mobileMenuBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          setMobileMenuOpen(mobileDrawer.hidden);
+        });
+        document.addEventListener('click', (e) => {
+          if (!mobileDrawer.hidden && !mobileDrawer.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+            setMobileMenuOpen(false);
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !mobileDrawer.hidden) {
+            setMobileMenuOpen(false);
+            mobileMenuBtn.focus();
+          }
+        });
+      }
+
+      document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const href = link.getAttribute('href');
+          if (!href || href === '#') return;
+          const target = document.querySelector(href);
+          if (!target) return;
+          e.preventDefault();
+          const wasOpen = mobileDrawer && !mobileDrawer.hidden;
+          if (wasOpen) {
+            setMobileMenuOpen(false);
+            requestAnimationFrame(() => scrollToTarget(target));
+          } else {
+            scrollToTarget(target);
+          }
+        });
+      });
 
       // 1. Scroll progress bar, header compaction, active nav & subtle parallax
       const scrollProgress = document.getElementById('scroll-progress');
@@ -1410,7 +1479,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           orderProductSelect.value = spotlightBtn.dataset.product;
         }
         popBagBadge();
-        document.getElementById('order')?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+        scrollToTarget(document.getElementById('order'));
       });
 
       // 4. Origin storytelling indicator sync (click + scroll)
@@ -1464,19 +1533,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const nameInput = document.getElementById('order-name');
         const phoneInput = document.getElementById('order-phone');
         const addressInput = document.getElementById('order-address');
-        const isValid = nameInput?.value.trim() && phoneInput?.value.trim() && addressInput?.value.trim();
+        const name = nameInput?.value.trim() || '';
+        const phone = phoneInput?.value.trim() || '';
+        const address = addressInput?.value.trim() || '';
+        const isValid = name && phone.replace(/\D/g, '').length >= 6 && address;
 
         if (!orderFeedback) return;
         orderFeedback.classList.remove('hidden', 'feedback-enter', 'bg-secondary-container', 'text-on-secondary-container', 'bg-error/10', 'text-error');
         void orderFeedback.offsetWidth;
 
         if (!isValid) {
-          orderFeedback.textContent = 'অনুগ্রহ করে আপনার নাম, মোবাইল নম্বর এবং ঠিকানা সঠিকভাবে পূরণ করুন।';
+          orderFeedback.textContent = 'অনুগ্রহ করে আপনার নাম, সঠিক মোবাইল নম্বর এবং ঠিকানা পূরণ করুন।';
           orderFeedback.classList.add('bg-error/10', 'text-error', 'feedback-enter');
+          if (!name) nameInput?.focus();
+          else if (phone.replace(/\D/g, '').length < 6) phoneInput?.focus();
+          else addressInput?.focus();
           return;
         }
 
-        orderFeedback.textContent = 'ধন্যবাদ! আপনার অর্ডার অনুরোধটি গ্রহণ করা হয়েছে। আমাদের প্রতিনিধি শীঘ্রই কল করে নিশ্চিত করবেন।';
+        const prod = document.getElementById('order-product')?.value || '';
+        const qty = document.getElementById('order-qty')?.value || '';
+        orderFeedback.textContent = `ধন্যবাদ ${name}! আপনার অর্ডার (${prod} — ${qty}) গ্রহণ করা হয়েছে। আমাদের প্রতিনিধি শীঘ্রই ${phone} নম্বরে কল করে নিশ্চিত করবেন।`;
         orderFeedback.classList.add('bg-secondary-container', 'text-on-secondary-container', 'feedback-enter');
         popBagBadge();
         orderForm.reset();
