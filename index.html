@@ -1,0 +1,1483 @@
+<!DOCTYPE html><html lang="bn" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MELLOW HIVE — মেলো হাইভ | প্রকৃতির মিষ্টতা, প্রতিদিনের ভালো লাগায়</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-teal': '#174C45',
+        'fresh-sage': '#A9C6A0',
+        'tangerine-coral': '#F18B55',
+        'butter-yellow': '#F5D77E',
+        'soft-mint': '#F3F7EF',
+        'deep-forest': '#203B32',
+        'primary': '#174C45',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#B8EDE3',
+        'on-primary-container': '#00201C',
+        'secondary': '#A9C6A0',
+        'on-secondary': '#174C45',
+        'secondary-container': '#CDEBC3',
+        'on-secondary-container': '#092008',
+        'accent': '#F18B55',
+        'on-accent': '#181D18',
+        'highlight': '#F5D77E',
+        'on-highlight': '#203B32',
+        'surface': '#F3F7EF',
+        'on-surface': '#203B32',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAFEF5',
+        'surface-container': '#EEF2EA',
+        'surface-container-high': '#E0E4DC',
+        'on-surface-variant': '#434842',
+        'outline': '#747872',
+        'outline-variant': '#C3C8C0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Anek Bangla"', 'sans-serif'],
+        'headline': ['"Anek Bangla"', 'sans-serif'],
+        'title': ['"Hind Siliguri"', 'sans-serif'],
+        'body': ['"Hind Siliguri"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '74px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '650ms',
+        'float-slow': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'float-slow': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'float-slow': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;600;700;800&amp;family=Hind+Siliguri:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Header entrance & scroll compaction */
+    @keyframes headerSlideDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .header-enter {
+      animation: headerSlideDown 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .nav-link-underline {
+      position: relative;
+    }
+    .nav-link-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 100%;
+      height: 2px;
+      background-color: #F18B55;
+      transform: scaleX(0);
+      transform-origin: right center;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link-underline:hover::after,
+    .nav-link-underline:focus-visible::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+
+    /* Hero animations */
+    @keyframes jarScaleIn {
+      from { opacity: 0; transform: scale(0.9) translateY(12px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .jar-enter {
+      animation: jarScaleIn 900ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes wordReveal {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .word-reveal {
+      display: inline-block;
+      opacity: 0;
+      animation: wordReveal 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+    @keyframes floatMedium {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-16px) rotate(-4deg); }
+    }
+    @keyframes leafSway {
+      0%, 100% { transform: rotate(-1.5deg); }
+      50% { transform: rotate(2deg); }
+    }
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+    .animate-float-slow { animation: floatSlow 6s ease-in-out infinite; }
+    .animate-float-medium { animation: floatMedium 4.5s ease-in-out infinite; }
+    .animate-float-gentle { animation: floatGentle 5.5s ease-in-out infinite; }
+    .animate-leaf-sway { animation: leafSway 7s ease-in-out infinite; transform-origin: bottom center; }
+
+    /* Scroll reveal classes */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1), transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Honey line draw */
+    .honey-line-draw {
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 900ms cubic-bezier(0.16, 1, 0.3, 1) 200ms;
+    }
+    .is-visible .honey-line-draw {
+      transform: scaleX(1);
+    }
+
+    /* SVG stroke draw */
+    .svg-draw-path {
+      stroke-dasharray: 160;
+      stroke-dashoffset: 160;
+      transition: stroke-dashoffset 1100ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .is-visible .svg-draw-path {
+      stroke-dashoffset: 0;
+    }
+
+    /* Origin scene clip reveal */
+    .clip-reveal {
+      clip-path: inset(0 12% 0 12% round 24px);
+      transition: clip-path 850ms cubic-bezier(0.16, 1, 0.3, 1), transform 850ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .is-visible .clip-reveal,
+    .clip-reveal.is-visible {
+      clip-path: inset(0 0% 0 0% round 24px);
+    }
+
+    /* Enhanced scroll progress bar */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      z-index: 60;
+      pointer-events: none;
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, #174C45 0%, #F5D77E 50%, #F18B55 100%);
+      will-change: transform;
+    }
+
+    /* Active nav state */
+    .nav-link-underline.is-active {
+      color: #174C45;
+    }
+    .nav-link-underline.is-active::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+
+    /* Hero subtle entrance & glow */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-fade-1 { opacity: 0; animation: fadeSlideUp 650ms cubic-bezier(0.16, 1, 0.3, 1) 40ms forwards; }
+    .hero-fade-2 { opacity: 0; animation: fadeSlideUp 700ms cubic-bezier(0.16, 1, 0.3, 1) 520ms forwards; }
+    .hero-fade-3 { opacity: 0; animation: fadeSlideUp 700ms cubic-bezier(0.16, 1, 0.3, 1) 660ms forwards; }
+
+    @keyframes glowPulse {
+      0%, 100% { transform: scale(1); opacity: 0.62; }
+      50% { transform: scale(1.09); opacity: 0.85; }
+    }
+    .animate-glow-pulse {
+      animation: glowPulse 5.5s ease-in-out infinite;
+    }
+
+    @keyframes dotRipple {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(2.8); opacity: 0; }
+    }
+    .dot-pulse-wrap {
+      position: relative;
+      display: inline-flex;
+      width: 8px;
+      height: 8px;
+    }
+    .dot-pulse-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #174C45;
+      animation: dotRipple 2.2s ease-out infinite;
+    }
+
+    /* Floating honey pollen particles */
+    @keyframes pollenDrift {
+      0% { transform: translateY(0px) translateX(0px) scale(0.9); opacity: 0; }
+      18% { opacity: 0.65; }
+      82% { opacity: 0.5; }
+      100% { transform: translateY(-90px) translateX(22px) scale(1.15); opacity: 0; }
+    }
+    .pollen-dot {
+      position: absolute;
+      border-radius: 9999px;
+      pointer-events: none;
+      animation: pollenDrift var(--dur, 9s) ease-in-out var(--delay, 0s) infinite;
+    }
+
+    /* Honeycomb gentle rotation / drift */
+    @keyframes hexFloatSpin {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-14px) rotate(6deg); }
+    }
+    .animate-hex-drift {
+      animation: hexFloatSpin 11s ease-in-out infinite;
+    }
+    .animate-hex-drift-reverse {
+      animation: hexFloatSpin 13s ease-in-out infinite reverse;
+    }
+
+    @keyframes hivePatternDrift {
+      0% { transform: translate(0, 0); }
+      50% { transform: translate(-28px, -16px); }
+      100% { transform: translate(0, 0); }
+    }
+    .hive-drift {
+      animation: hivePatternDrift 24s ease-in-out infinite;
+    }
+
+    /* Extra directional scroll reveals & stagger */
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-28px);
+      transition: opacity 720ms cubic-bezier(0.16, 1, 0.3, 1), transform 720ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity 720ms cubic-bezier(0.16, 1, 0.3, 1), transform 720ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.94) translateY(20px);
+      transition: opacity 760ms cubic-bezier(0.16, 1, 0.3, 1), transform 760ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-left.is-visible,
+    .reveal-right.is-visible,
+    .reveal-scale.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+    .stagger-1 { transition-delay: 80ms; }
+    .stagger-2 { transition-delay: 160ms; }
+    .stagger-3 { transition-delay: 240ms; }
+    .stagger-4 { transition-delay: 320ms; }
+    .stagger-5 { transition-delay: 400ms; }
+
+    /* Spotlight switch transition */
+    #spotlight-img {
+      transition: opacity 280ms cubic-bezier(0.16, 1, 0.3, 1), transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #spotlight-img.is-swapping {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    #spotlight-info {
+      transition: opacity 240ms cubic-bezier(0.16, 1, 0.3, 1), transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #spotlight-info.is-swapping {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    /* Button shimmer sweep */
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.34) 50%, transparent 75%);
+      transform: translateX(-120%);
+      transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+    }
+    .btn-shimmer:hover::after {
+      transform: translateX(120%);
+    }
+
+    /* Bundle glow & badge pop */
+    @keyframes bundleGlow {
+      0%, 100% { box-shadow: 0 10px 26px -10px rgba(241, 139, 85, 0.45); }
+      50% { box-shadow: 0 16px 34px -8px rgba(245, 215, 126, 0.55); }
+    }
+    .animate-bundle-glow {
+      animation: bundleGlow 4s ease-in-out infinite;
+    }
+
+    @keyframes badgePop {
+      0% { transform: scale(0.4); opacity: 0; }
+      65% { transform: scale(1.22); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-badge-pop {
+      animation: badgePop 380ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Review star pop when visible */
+    @keyframes starPop {
+      0% { transform: scale(0.4) rotate(-18deg); opacity: 0; }
+      70% { transform: scale(1.18) rotate(4deg); opacity: 1; }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+    .review-card .star-icon {
+      opacity: 0;
+    }
+    .review-card.is-visible .star-icon {
+      animation: starPop 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .review-card.is-visible .star-icon:nth-child(1) { animation-delay: 120ms; }
+    .review-card.is-visible .star-icon:nth-child(2) { animation-delay: 180ms; }
+    .review-card.is-visible .star-icon:nth-child(3) { animation-delay: 240ms; }
+    .review-card.is-visible .star-icon:nth-child(4) { animation-delay: 300ms; }
+    .review-card.is-visible .star-icon:nth-child(5) { animation-delay: 360ms; }
+
+    /* Smooth accordion content reveal */
+    @keyframes accordionReveal {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    details[open] > div {
+      animation: accordionReveal 340ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Origin scene image hover zoom */
+    .origin-scene .clip-reveal img {
+      transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .origin-scene:hover .clip-reveal img {
+      transform: scale(1.045);
+    }
+
+    /* Feature card icon hover nudge */
+    .feature-card {
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1), border-color 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .feature-card:hover {
+      box-shadow: 0 18px 36px -18px rgba(23, 76, 69, 0.22);
+    }
+    .feature-card svg {
+      transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .feature-card:hover svg {
+      transform: scale(1.1) rotate(-4deg);
+    }
+
+    /* Smooth header shadow transition */
+    #nav-pill {
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1), background-color 260ms ease;
+    }
+
+    /* Order feedback entrance */
+    @keyframes feedbackSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .feedback-enter {
+      animation: feedbackSlide 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Hero jar parallax layer */
+    #hero-jar-tilt {
+      transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+    }
+
+    /* Hide scrollbar for horizontal rails */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-up, .reveal-left, .reveal-right, .reveal-scale, .word-reveal, .hero-fade-1, .hero-fade-2, .hero-fade-3, .review-card .star-icon { opacity: 1 !important; transform: none !important; }
+      .honey-line-draw { transform: scaleX(1) !important; }
+      .svg-draw-path { stroke-dashoffset: 0 !important; }
+      .clip-reveal { clip-path: none !important; }
+      .pollen-dot { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-highlight selection:text-on-highlight overflow-x-hidden">
+  <!-- Scroll progress bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- 2. FLOATING PILL HEADER -->
+  <header id="site-header" class="fixed top-4 inset-x-0 z-50 px-gutter-md md:px-gutter-xl pointer-events-none header-enter">
+    <div id="nav-pill" class="pointer-events-auto max-w-6xl mx-auto rounded-full bg-surface/90 backdrop-blur-md border border-primary/10 shadow-lg px-gutter-md md:px-gutter-lg py-gutter-sm transition-transform duration-state-change flex items-center justify-between gap-gutter-md">
+      <!-- Left: Custom Logo -->
+      <a href="#hero" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full pr-gutter-xs" aria-label="MELLOW HIVE Home">
+        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0 transition-transform duration-state-change group-hover:scale-105">
+          <path d="M18 3L30 10V24L18 31L6 24V10L18 3Z" fill="#174C45"></path>
+          <path d="M18 9C18 9 23.5 14.2 23.5 18.5C23.5 21.5376 21.0376 24 18 24C14.9624 24 12.5 21.5376 12.5 18.5C12.5 14.2 18 9 18 9Z" fill="#F5D77E"></path>
+          <circle cx="16.5" cy="17.5" r="1.5" fill="#174C45"></circle>
+        </svg>
+        <div class="flex flex-col leading-none">
+          <span class="font-label text-label-lg font-extrabold tracking-tight text-primary">MELLOW HIVE</span>
+          <span class="font-body text-label-sm text-on-surface-variant">মেলো হাইভ</span>
+        </div>
+      </a>
+
+      <!-- Center: Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-md lg:gap-gutter-xl">
+        <a href="#collection" class="nav-link-underline font-label text-label-lg text-on-surface hover:text-primary py-2">Our Honey</a>
+        <a href="#origin" class="nav-link-underline font-label text-label-lg text-on-surface hover:text-primary py-2">Story</a>
+        <a href="#why" class="nav-link-underline font-label text-label-lg text-on-surface hover:text-primary py-2">Quality</a>
+        <a href="#faq" class="nav-link-underline font-label text-label-lg text-on-surface hover:text-primary py-2">FAQ</a>
+      </nav>
+
+      <!-- Right: Shopping Bag & CTA -->
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#order" aria-label="অর্ডার ব্যাগ দেখুন" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-primary border border-outline-variant/60 transition-transform duration-state-change hover:bg-secondary-container hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span id="bag-count" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center tabular-nums">1</span>
+        </a>
+        <a href="#order" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="btn-shimmer inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md md:px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-body text-label-lg font-semibold transition-transform duration-state-change hover:scale-[1.03] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+          <span data-design-text-token="label-lg">অর্ডার করুন</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. HERO — IMMERSIVE BOTANICAL COMPOSITION -->
+    <section id="hero" class="relative pt-24 pb-gutter-2xl md:pt-24 lg:pt-24 md:pb-section-sm overflow-hidden">
+      <!-- Parallax Honeycomb Background Shapes -->
+      <div id="hero-parallax-bg" class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <svg class="animate-hex-drift absolute -top-12 -left-16 w-72 h-72 text-secondary/25" viewBox="0 0 200 200" fill="currentColor">
+          <polygon points="100,10 180,55 180,145 100,190 20,145 20,55"></polygon>
+        </svg>
+        <svg class="animate-hex-drift-reverse absolute top-1/4 right-6 w-56 h-56 text-secondary/20" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3">
+          <polygon points="100,15 175,58 175,142 100,185 25,142 25,58"></polygon>
+          <polygon points="100,45 150,73 150,127 100,155 50,127 50,73"></polygon>
+        </svg>
+        <svg class="animate-hex-drift absolute bottom-12 left-1/4 w-44 h-44 text-highlight/40" style="animation-delay: -3s;" viewBox="0 0 200 200" fill="currentColor">
+          <polygon points="100,10 180,55 180,145 100,190 20,145 20,55"></polygon>
+        </svg>
+        <!-- Subtle floating honey pollen particles -->
+        <span class="pollen-dot w-2 h-2 bg-highlight/80" style="left: 14%; top: 72%; --dur: 8.5s; --delay: 0s;"></span>
+        <span class="pollen-dot w-1.5 h-1.5 bg-accent/65" style="left: 28%; top: 82%; --dur: 10s; --delay: 1.8s;"></span>
+        <span class="pollen-dot w-2.5 h-2.5 bg-highlight/70" style="left: 46%; top: 68%; --dur: 9.5s; --delay: 3.2s;"></span>
+        <span class="pollen-dot w-1.5 h-1.5 bg-secondary/75" style="left: 62%; top: 84%; --dur: 11s; --delay: 0.7s;"></span>
+        <span class="pollen-dot w-2 h-2 bg-accent/60" style="left: 78%; top: 76%; --dur: 9s; --delay: 2.5s;"></span>
+        <span class="pollen-dot w-1.5 h-1.5 bg-highlight/90" style="left: 88%; top: 66%; --dur: 10.5s; --delay: 4.1s;"></span>
+      </div>
+
+      <!-- Botanical Leaf Framing (Top-Right & Bottom-Left) -->
+      <svg class="pointer-events-none animate-leaf-sway absolute top-20 right-0 w-44 md:w-64 text-primary/15" viewBox="0 0 220 260" fill="currentColor" aria-hidden="true">
+        <path d="M210 10C150 30 110 80 105 140C150 135 195 95 210 10Z"></path>
+        <path d="M180 110C120 120 80 160 70 220C120 210 165 170 180 110Z"></path>
+      </svg>
+      <svg class="pointer-events-none animate-leaf-sway absolute bottom-4 left-0 w-40 md:w-56 text-secondary/45" viewBox="0 0 200 220" fill="currentColor" aria-hidden="true">
+        <path d="M10 210C30 140 85 105 145 110C135 165 80 205 10 210Z"></path>
+        <path d="M20 120C45 70 95 50 140 60C120 105 70 125 20 120Z"></path>
+      </svg>
+
+      <div class="relative z-10 max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg w-full">
+        <div class="relative grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl lg:gap-gutter-2xl">
+
+          <!-- Botanical Typography Layer (Left) -->
+          <div class="md:col-span-6 relative z-20 flex flex-col gap-gutter-lg order-2 md:order-1">
+            <div class="hero-fade-1 inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container border border-primary/15">
+              <span class="dot-pulse-wrap" aria-hidden="true">
+                <span class="w-2 h-2 rounded-full bg-primary"></span>
+              </span>
+              <span class="font-label text-label-sm uppercase tracking-wider">Bangladeshi Botanical Honey</span>
+            </div>
+
+            <h1 class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance">
+              <span class="word-reveal" style="animation-delay: 80ms;">প্রকৃতির</span>
+              <span class="word-reveal" style="animation-delay: 180ms;">মিষ্টতা,</span><br class="hidden sm:inline">
+              <span class="word-reveal text-primary" style="animation-delay: 280ms;">প্রতিদিনের</span>
+              <span class="word-reveal text-primary" style="animation-delay: 380ms;">ভালো</span>
+              <span class="word-reveal text-primary" style="animation-delay: 480ms;">লাগায়।</span>
+            </h1>
+
+            <p class="hero-fade-2 font-body text-body-lg text-on-surface-variant max-w-lg text-pretty">
+              বিশ্বস্ত উৎস থেকে সংগৃহীত মধুর স্বাদ ও ঘ্রাণ উপভোগ করুন MELLOW HIVE-এর সঙ্গে।
+            </p>
+
+            <div class="hero-fade-3 flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#collection" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-shimmer inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary font-body text-label-lg font-semibold shadow-md transition-transform duration-state-change hover:scale-[1.03] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">আমাদের মধু দেখুন</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+              </a>
+              <a href="#origin" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-md rounded-full border border-primary/25 bg-surface-container-lowest text-primary font-body text-label-lg font-semibold transition-transform duration-state-change hover:bg-secondary-container hover:scale-[1.02] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">আমাদের গল্প জানুন</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Honey Jar Composition Directly to the Right of Headline -->
+          <div class="md:col-span-6 relative flex items-center justify-center order-1 md:order-2">
+            <!-- Soft Yellow Circular Glow Behind Product -->
+            <div class="animate-glow-pulse absolute w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 lg:w-[440px] lg:h-[440px] rounded-full bg-highlight/65 blur-2xl" aria-hidden="true"></div>
+
+            <!-- Suspended Honey Droplets -->
+            <svg class="animate-float-slow absolute top-6 left-6 sm:left-12 w-7 h-9 text-accent drop-shadow-sm z-20" viewBox="0 0 28 36" fill="currentColor" aria-hidden="true">
+              <path d="M14 2C14 2 26 15.5 26 23.5C26 30.4 20.6 35 14 35C7.4 35 2 30.4 2 23.5C2 15.5 14 2 14 2Z"></path>
+            </svg>
+            <svg class="animate-float-medium absolute bottom-12 right-4 sm:right-12 w-6 h-8 text-highlight drop-shadow-sm z-20" viewBox="0 0 28 36" fill="currentColor" aria-hidden="true">
+              <path d="M14 2C14 2 26 15.5 26 23.5C26 30.4 20.6 35 14 35C7.4 35 2 30.4 2 23.5C2 15.5 14 2 14 2Z"></path>
+            </svg>
+            <svg class="animate-float-slow absolute top-1/2 -right-1 sm:right-2 w-4 h-5 text-accent/80 z-20" style="animation-delay: 1.4s;" viewBox="0 0 28 36" fill="currentColor" aria-hidden="true">
+              <path d="M14 2C14 2 26 15.5 26 23.5C26 30.4 20.6 35 14 35C7.4 35 2 30.4 2 23.5C2 15.5 14 2 14 2Z"></path>
+            </svg>
+
+            <!-- Hero Honey Jar Image (90% to 100% scale on load + smooth vertical float + subtle tilt) -->
+            <div id="hero-jar-tilt" class="relative z-10">
+              <div class="animate-float-gentle">
+                <div class="jar-enter w-64 sm:w-72 md:w-80 lg:w-[380px] xl:w-[420px] rounded-xl overflow-hidden shadow-2xl border-4 border-surface-container-lowest">
+                  <img src="images/image_1.png" alt="MELLOW HIVE প্রাকৃতিক কাঁচা মধুর স্বচ্ছ কাঁচের জার" class="w-full h-auto object-cover aspect-[3/4] transition-transform duration-surface-enter hover:scale-105">
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BRAND INTRODUCTION — FULL-WIDTH DEEP TEAL SCROLL REVEAL -->
+    <section id="story" class="relative bg-primary text-on-primary py-section-sm md:py-section-lg overflow-hidden">
+      <!-- Slow-moving organic decorative shapes -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full bg-secondary/10 animate-float-slow" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-28 -left-16 w-96 h-96 rounded-full bg-highlight/10 animate-float-medium" aria-hidden="true"></div>
+      <span class="pollen-dot w-1.5 h-1.5 bg-highlight/55" style="left: 12%; top: 82%; --dur: 10s; --delay: 0.4s;" aria-hidden="true"></span>
+      <span class="pollen-dot w-2 h-2 bg-highlight/40" style="left: 52%; top: 88%; --dur: 12s; --delay: 2.1s;" aria-hidden="true"></span>
+      <span class="pollen-dot w-1.5 h-1.5 bg-accent/45" style="left: 84%; top: 80%; --dur: 9.5s; --delay: 1.2s;" aria-hidden="true"></span>
+
+      <div class="relative z-10 max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-center">
+          <div class="md:col-span-7 reveal-left flex flex-col gap-gutter-xl">
+            <span class="font-label text-label-sm uppercase tracking-widest text-highlight">Our Sourcing Philosophy</span>
+
+            <div>
+              <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
+                প্রকৃতির কাছ থেকে,<br>
+                যত্নের সঙ্গে আপনার কাছে।
+              </h2>
+              <div class="honey-line-draw h-1.5 w-36 md:w-56 rounded-full bg-highlight mt-gutter-md"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-xl pt-gutter-sm">
+              <p class="font-body text-body-lg text-primary-container/90 text-pretty">
+                বাংলাদেশের সুন্দরবনের ম্যানগ্রোভ বন থেকে শুরু করে গ্রামবাংলার সরিষা, কালোজিরা ও লিচু বাগান—প্রতিটি মৌসুমের মধু আমরা সংগ্রহ করি সরাসরি মাঠপর্যায়ের বিশ্বস্ত মৌয়াল ও অভিজ্ঞ মৌচাষিদের কাছ থেকে।
+              </p>
+              <p class="font-body text-body-lg text-primary-container/90 text-pretty">
+                প্রতিটি ব্যাচে থাকে উৎপত্তিস্থল ও সংগ্রহের সময়ের স্বচ্ছ তথ্য। অপ্রয়োজনীয় প্রক্রিয়াজাতকরণ ছাড়াই পরিচ্ছন্ন পরিবেশে কাঁচের জারে সিল করে পৌঁছে দেওয়া হয় আপনার টেবিলে।
+              </p>
+            </div>
+          </div>
+
+          <div class="md:col-span-5 reveal-right relative">
+            <div class="animate-glow-pulse absolute -inset-4 rounded-full bg-highlight/20 blur-2xl pointer-events-none" aria-hidden="true"></div>
+            <div class="animate-float-gentle relative overflow-hidden rounded-xl border border-on-primary/15 shadow-2xl">
+              <img src="images/image_2.png" alt="প্রাকৃতিক ভেষজ পাতা ও সোনালি মধুর কাঁচের জার" loading="lazy" class="w-full h-auto object-cover aspect-[4/3] transition-transform duration-surface-enter hover:scale-105">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HONEY COLLECTION — INTERACTIVE HORIZONTAL PRODUCT SHOWCASE -->
+    <section id="collection" class="py-section-sm md:py-section-lg bg-surface overflow-hidden">
+      <div class="max-w-6xl mx-auto px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-2xl reveal-up">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-widest text-primary">Single-Origin Harvests</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mt-gutter-xs">আমাদের মধুর সংগ্রহ</h2>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button id="carousel-prev" type="button" aria-label="পূর্ববর্তী মধু" class="w-11 h-11 rounded-full border border-outline-variant bg-surface-container-lowest text-primary flex items-center justify-center transition-transform duration-state-change hover:bg-secondary-container hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+            </button>
+            <button id="carousel-next" type="button" aria-label="পরবর্তী মধু" class="w-11 h-11 rounded-full border border-outline-variant bg-surface-container-lowest text-primary flex items-center justify-center transition-transform duration-state-change hover:bg-secondary-container hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Spotlight Stage + Draggable Horizontal Strip -->
+        <div class="reveal-scale grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-2xl border border-outline-variant/50 shadow-sm mb-gutter-xl">
+          <div class="lg:col-span-6 overflow-hidden rounded-lg bg-surface-container">
+            <img id="spotlight-img" src="images/image_3.png" alt="Sundarbans Honey" class="w-full h-72 sm:h-96 object-cover transition-transform duration-surface-enter hover:scale-105">
+          </div>
+          <div id="spotlight-info" class="lg:col-span-6 flex flex-col gap-gutter-md transition-opacity duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span id="spotlight-source" class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Sundarbans Mangrove Forest</span>
+              <span id="spotlight-weight" class="font-label text-label-sm text-on-surface-variant tabular-nums">২৫০ গ্রাম / ৫০০ গ্রাম / ১ কেজি</span>
+            </div>
+            <div>
+              <h3 id="spotlight-name" class="font-label text-headline-lg-mobile md:text-headline-lg text-on-surface">Sundarbans Honey</h3>
+              <p id="spotlight-bn" class="font-body text-title-md text-primary">সুন্দরবনের প্রাকৃতিক মধু</p>
+            </div>
+            <p id="spotlight-taste" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              গভীর অ্যাম্বার রঙ, ম্যানগ্রোভ ফুলের হালকা বুনো ঘ্রাণ এবং মসৃণ তরল টেক্সচার।
+            </p>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-outline-variant/40">
+              <div>
+                <span class="block font-label text-label-sm text-on-surface-variant">৫০০ গ্রাম জার</span>
+                <span id="spotlight-price" class="font-label text-headline-md text-primary font-bold tabular-nums">৳ ৮৫০</span>
+              </div>
+              <button id="spotlight-order-btn" type="button" data-product="Sundarbans Honey" class="btn-shimmer inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-body text-label-lg font-semibold transition-transform duration-state-change hover:scale-[1.03] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <span>অর্ডার করুন</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Horizontal Draggable Selector Rail -->
+        <div id="product-rail" class="flex gap-gutter-md overflow-x-auto no-scrollbar cursor-grab active:cursor-grabbing pb-gutter-sm snap-x snap-mandatory" role="tablist" aria-label="Honey varieties">
+          <button type="button" role="tab" aria-selected="true" data-index="0" class="product-tab snap-start shrink-0 w-64 sm:w-72 text-left rounded-lg p-gutter-md bg-surface-container-lowest border-2 border-primary shadow-sm transition-transform duration-state-change hover:-translate-y-1 flex items-center gap-gutter-md">
+            <img src="images/image_3.png" alt loading="lazy" class="w-16 h-16 rounded-md object-cover shrink-0">
+            <div>
+              <span class="block font-label text-label-lg text-on-surface">Sundarbans Honey</span>
+              <span class="block font-body text-label-sm text-on-surface-variant">সুন্দরবনের মধু • ৳ ৮৫০</span>
+            </div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" data-index="1" class="product-tab snap-start shrink-0 w-64 sm:w-72 text-left rounded-lg p-gutter-md bg-surface-container-low border border-outline-variant/50 transition-transform duration-state-change hover:-translate-y-1 flex items-center gap-gutter-md">
+            <img src="images/image_4.png" alt loading="lazy" class="w-16 h-16 rounded-md object-cover shrink-0">
+            <div>
+              <span class="block font-label text-label-lg text-on-surface">Mustard Flower Honey</span>
+              <span class="block font-body text-label-sm text-on-surface-variant">সরিষা ফুলের মধু • ৳ ৬২০</span>
+            </div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" data-index="2" class="product-tab snap-start shrink-0 w-64 sm:w-72 text-left rounded-lg p-gutter-md bg-surface-container-low border border-outline-variant/50 transition-transform duration-state-change hover:-translate-y-1 flex items-center gap-gutter-md">
+            <img src="images/image_5.png" alt loading="lazy" class="w-16 h-16 rounded-md object-cover shrink-0">
+            <div>
+              <span class="block font-label text-label-lg text-on-surface">Black Seed Flower Honey</span>
+              <span class="block font-body text-label-sm text-on-surface-variant">কালোজিরা ফুলের মধু • ৳ ৯৫০</span>
+            </div>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" data-index="3" class="product-tab snap-start shrink-0 w-64 sm:w-72 text-left rounded-lg p-gutter-md bg-surface-container-low border border-outline-variant/50 transition-transform duration-state-change hover:-translate-y-1 flex items-center gap-gutter-md">
+            <img src="images/image_6.png" alt loading="lazy" class="w-16 h-16 rounded-md object-cover shrink-0">
+            <div>
+              <span class="block font-label text-label-lg text-on-surface">Litchi Flower Honey</span>
+              <span class="block font-body text-label-sm text-on-surface-variant">লিচু ফুলের মধু • ৳ ৬৮০</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HONEY ORIGIN — VISUAL STORYTELLING (Horizontal on Desktop, Vertical on Mobile) -->
+    <section id="origin" class="py-section-sm md:py-section-lg bg-surface-container">
+      <div class="max-w-6xl mx-auto px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-2xl reveal-up">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-widest text-primary">Origin Documentary</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mt-gutter-xs">মাঠ থেকে আপনার ঘরে</h2>
+          </div>
+          <!-- Animated Number Indicator -->
+          <div class="flex items-center gap-gutter-sm font-label text-label-lg tabular-nums">
+            <button type="button" data-scene="0" class="origin-ind min-w-[44px] min-h-[44px] inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary transition-colors duration-state-change">01</button>
+            <button type="button" data-scene="1" class="origin-ind min-w-[44px] min-h-[44px] inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant transition-colors duration-state-change">02</button>
+            <button type="button" data-scene="2" class="origin-ind min-w-[44px] min-h-[44px] inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant transition-colors duration-state-change">03</button>
+          </div>
+        </div>
+
+        <!-- Desktop Horizontal Scroll Track / Mobile Vertical Stack -->
+        <div id="origin-track" class="flex flex-col md:flex-row gap-gutter-xl md:overflow-x-auto no-scrollbar md:snap-x md:snap-mandatory pb-gutter-sm">
+          <!-- Scene 01 -->
+          <article data-scene-idx="0" class="origin-scene reveal-up md:snap-center shrink-0 w-full md:w-[640px] lg:w-[760px] flex flex-col gap-gutter-md">
+            <div class="clip-reveal overflow-hidden rounded-lg bg-surface-container-high">
+              <img src="images/image_7.png" alt="বাংলাদেশের প্রাকৃতিক ফুল ও ম্যানগ্রোভ বনাঞ্চল" loading="lazy" class="w-full h-64 md:h-[400px] object-cover">
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md px-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-surface">01 — প্রকৃতির উৎস</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-md">মৌসুম অনুযায়ী সুন্দরবন ও নির্মল গ্রামীণ ফসলি মাঠ থেকে ফুলের মধু।</p>
+            </div>
+          </article>
+
+          <!-- Scene 02 -->
+          <article data-scene-idx="1" class="origin-scene reveal-up md:snap-center shrink-0 w-full md:w-[640px] lg:w-[760px] flex flex-col gap-gutter-md">
+            <div class="clip-reveal overflow-hidden rounded-lg bg-surface-container-high">
+              <img src="images/image_8.png" alt="যত্নসহকারে প্রাকৃতিক মৌচাক থেকে মধু সংগ্রহ" loading="lazy" class="w-full h-64 md:h-[400px] object-cover">
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md px-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-surface">02 — যত্নসহকারে সংগ্রহ</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-md">দক্ষ সংগ্রাহকদের হাতে প্রাকৃতিক গুণাগুণ অক্ষুণ্ণ রেখে পরিচ্ছন্ন আহরণ।</p>
+            </div>
+          </article>
+
+          <!-- Scene 03 -->
+          <article data-scene-idx="2" class="origin-scene reveal-up md:snap-center shrink-0 w-full md:w-[640px] lg:w-[760px] flex flex-col gap-gutter-md">
+            <div class="clip-reveal overflow-hidden rounded-lg bg-surface-container-high">
+              <img src="images/image_9.png" alt="নিরাপদ কাঁচের জারে মধু প্যাকেজিং" loading="lazy" class="w-full h-64 md:h-[400px] object-cover">
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md px-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-surface">03 — নিরাপদ প্যাকেজিং</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-md">ফুড-গ্রেড জারে এয়ারটাইট সিলিং এবং ব্যাচ কোডসহ সুরক্ষিত ডেলিভারি।</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. WHY MELLOW HIVE — ASYMMETRIC TYPOGRAPHIC FEATURES WITH SVG STROKE ANIMATION -->
+    <section id="why" class="py-section-sm md:py-section-lg bg-surface">
+      <div class="max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="max-w-xl mb-gutter-2xl reveal-up">
+          <span class="font-label text-label-sm uppercase tracking-widest text-primary">Why Mellow Hive</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mt-gutter-xs">কেন MELLOW HIVE বেছে নেবেন</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <!-- Feature 1 -->
+          <div class="feature-card reveal-up stagger-1 md:col-span-6 p-gutter-xl rounded-xl bg-surface-container-lowest border border-outline-variant/40 hover:-translate-y-1.5 flex flex-col gap-gutter-md">
+            <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true" class="text-primary">
+              <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5" class="svg-draw-path"></circle>
+              <path d="M16 24L22 30L33 18" stroke="#F18B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" class="svg-draw-path"></path>
+            </svg>
+            <h3 class="font-headline text-headline-md text-on-surface">স্বচ্ছ উৎসের তথ্য</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">কোন অঞ্চল ও কোন মৌসুমের ফুল থেকে মধু সংগৃহীত হয়েছে, তা প্রতিটি জারেই স্পষ্টভাবে উল্লেখ থাকে।</p>
+          </div>
+
+          <!-- Feature 2 (Offset on desktop for asymmetric rhythm) -->
+          <div class="feature-card reveal-up stagger-2 md:col-span-6 md:mt-gutter-2xl p-gutter-xl rounded-xl bg-secondary-container/45 border border-secondary/50 hover:-translate-y-1.5 flex flex-col gap-gutter-md">
+            <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true" class="text-primary">
+              <rect x="12" y="14" width="24" height="24" rx="6" stroke="currentColor" stroke-width="2.5" class="svg-draw-path"></rect>
+              <path d="M17 14V10H31V14" stroke="#F18B55" stroke-width="2.5" stroke-linecap="round" class="svg-draw-path"></path>
+            </svg>
+            <h3 class="font-headline text-headline-md text-on-surface">যত্নসহকারে প্যাকেজিং</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">স্বাদ ও ঘ্রাণ অটুট রাখতে প্রতিটি বোতল জীবাণুমুক্ত করে নিরাপদ সিলিংয়ে প্যাক করা হয়।</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card reveal-up stagger-3 md:col-span-5 p-gutter-xl rounded-xl bg-highlight/30 border border-highlight/60 hover:-translate-y-1.5 flex flex-col gap-gutter-md">
+            <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true" class="text-primary">
+              <path d="M24 8C24 8 36 21 36 29C36 35.6 30.6 41 24 41C17.4 41 12 35.6 12 29C12 21 24 8 24 8Z" stroke="currentColor" stroke-width="2.5" class="svg-draw-path"></path>
+            </svg>
+            <h3 class="font-headline text-headline-md text-on-surface">স্বতন্ত্র প্রাকৃতিক স্বাদ</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">ফুলভেদে মধুর রঙ, ঘনত্ব ও ঘ্রাণের স্বাভাবিক বৈচিত্র্য আমরা অক্ষুণ্ণ রাখি।</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-card reveal-up stagger-4 md:col-span-7 md:mt-gutter-xl p-gutter-xl rounded-xl bg-surface-container-lowest border border-outline-variant/40 hover:-translate-y-1.5 flex flex-col gap-gutter-md">
+            <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true" class="text-primary">
+              <path d="M8 18H30V34H8V18Z" stroke="currentColor" stroke-width="2.5" class="svg-draw-path"></path>
+              <path d="M30 23H37L41 28V34H30" stroke="#F18B55" stroke-width="2.5" stroke-linejoin="round" class="svg-draw-path"></path>
+            </svg>
+            <h3 class="font-headline text-headline-md text-on-surface">নির্ভরযোগ্য ডেলিভারি</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">ঢাকা ও সারা বাংলাদেশে সুরক্ষিত প্যাকেজিংয়ে দ্রুত হোম ডেলিভারি সুবিধা।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PRODUCT EXPERIENCE — EDITORIAL FOOD PHOTOGRAPHY -->
+    <section class="relative py-section-sm md:py-section-lg bg-surface-container-low overflow-hidden">
+      <div class="max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="reveal-scale relative rounded-xl overflow-hidden shadow-xl">
+          <img id="experience-img" src="images/image_10.png" alt="সকালের নাস্তায় রুটি ও ফলের ওপর সোনালি মধু ঢালা হচ্ছে" loading="lazy" class="w-full h-[380px] sm:h-[440px] md:h-[520px] lg:h-[580px] object-cover transition-transform duration-surface-enter">
+          <!-- Scrim for guaranteed AA text contrast -->
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-forest via-deep-forest/80 to-deep-forest/20" aria-hidden="true"></div>
+
+          <div class="relative md:absolute md:inset-x-0 md:bottom-0 bg-deep-forest md:bg-transparent p-gutter-lg md:p-gutter-2xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="max-w-xl">
+              <span class="font-label text-label-sm uppercase tracking-widest text-highlight">Daily Ritual</span>
+              <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary mt-gutter-xs text-balance">
+                এক চামচ মধুতে প্রকৃতির নিজস্ব স্বাদ।
+              </h2>
+            </div>
+            <p class="font-body text-body-lg text-primary-container max-w-sm text-pretty">
+              সকালের গরম টোস্ট, ওটস, দই কিংবা এক কাপ চায়ের সাথে মিশে যাক খাঁটি ফুলের স্নিগ্ধতা।
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CUSTOMER REVIEWS — HORIZONTAL TESTIMONIAL SLIDER -->
+    <section class="py-section-sm md:py-section-lg bg-surface">
+      <div class="max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl reveal-up">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-widest text-primary">Verified Buyers</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface mt-gutter-xs">ক্রেতাদের অভিজ্ঞতা</h2>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button id="review-prev" type="button" aria-label="পূর্ববর্তী মতামত" class="w-11 h-11 rounded-full border border-outline-variant bg-surface-container-lowest text-primary flex items-center justify-center hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+            </button>
+            <button id="review-next" type="button" aria-label="পরবর্তী মতামত" class="w-11 h-11 rounded-full border border-outline-variant bg-surface-container-lowest text-primary flex items-center justify-center hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="reviews-slider" class="flex gap-gutter-lg overflow-x-auto no-scrollbar snap-x snap-mandatory pb-gutter-sm">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-1 snap-start shrink-0 w-80 sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
+            <div>
+              <div class="flex items-center gap-1 text-accent mb-gutter-sm" aria-label="৫ স্টার রেটিং">
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface text-pretty">“সরিষা ফুলের মধুর ঘ্রাণ আর ঘনত্ব দারুণ লেগেছে। প্যাকেজিং খুব পরিচ্ছন্ন ছিল, হাতে পেয়েই ভালো লেগেছে।”</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+              <span class="font-body text-title-md text-on-surface">ফারহানা ইসলাম</span>
+              <span class="font-label text-label-sm text-primary">Verified • ঢাকা</span>
+            </footer>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-2 snap-start shrink-0 w-80 sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
+            <div>
+              <div class="flex items-center gap-1 text-accent mb-gutter-sm" aria-label="৫ স্টার রেটিং">
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface text-pretty">“সুন্দরবনের মধু অর্ডার করেছিলাম। স্বাদ একদম প্রাকৃতিক, পরিবারের সবার সকালের নাস্তায় নিয়মিত থাকছে।”</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+              <span class="font-body text-title-md text-on-surface">তানভীর আহমেদ</span>
+              <span class="font-label text-label-sm text-primary">Verified • চট্টগ্রাম</span>
+            </footer>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-3 snap-start shrink-0 w-80 sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
+            <div>
+              <div class="flex items-center gap-1 text-accent mb-gutter-sm" aria-label="৫ স্টার রেটিং">
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface text-pretty">“কালোজিরা ফুলের মধু খুব যত্ন করে বাবল র‍্যাপে পাঠানো হয়েছে। ডেলিভারিও সময়মতো পেয়েছি।”</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+              <span class="font-body text-title-md text-on-surface">নুসরাত জাহান</span>
+              <span class="font-label text-label-sm text-primary">Verified • সিলেট</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. SPECIAL OFFER & ORDER SECTION -->
+    <section id="order" class="relative py-section-sm md:py-section-lg bg-primary text-on-primary overflow-hidden">
+      <!-- Organic moving accent shape -->
+      <div class="pointer-events-none absolute -top-24 right-0 w-80 h-80 rounded-full bg-accent/25 animate-float-slow" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-24 left-12 w-72 h-72 rounded-full bg-highlight/15 animate-float-medium" aria-hidden="true"></div>
+      <span class="pollen-dot w-2 h-2 bg-highlight/55" style="left: 18%; top: 86%; --dur: 10s; --delay: 0.6s;" aria-hidden="true"></span>
+      <span class="pollen-dot w-1.5 h-1.5 bg-accent/55" style="left: 72%; top: 82%; --dur: 9s; --delay: 2.3s;" aria-hidden="true"></span>
+
+      <div class="relative z-10 max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-start">
+
+          <!-- Left: Packages & Offer Summary -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg reveal-left">
+            <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-sm font-bold">
+              Combo &amp; Direct Order
+            </span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance">
+              আপনার পছন্দের মধু অর্ডার করুন আজই।
+            </h2>
+
+            <!-- Package Pricing Cards -->
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-lg bg-on-primary/10 border border-on-primary/20 p-gutter-md flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="block font-label text-title-md text-on-primary">২৫০ গ্রাম / ৫০০ গ্রাম / ১ কেজি</span>
+                  <span class="block font-body text-body-md text-primary-container">সরিষা ৳ ৬২০ • লিচু ৳ ৬৮০ • সুন্দরবন ৳ ৮৫০ • কালোজিরা ৳ ৯৫০ (৫০০ গ্রাম)</span>
+                </div>
+              </div>
+
+              <div class="animate-bundle-glow rounded-lg bg-accent text-on-accent p-gutter-md flex items-center justify-between gap-gutter-md transition-transform duration-state-change hover:scale-[1.02]">
+                <div>
+                  <span class="block font-label text-label-sm uppercase tracking-wider font-bold">Bundle Offer</span>
+                  <span class="block font-body text-title-md font-semibold">২ × ৫০০ গ্রাম কম্বো প্যাক — ডেলিভারি চার্জ ফ্রি</span>
+                </div>
+                <span class="font-label text-title-lg font-extrabold tabular-nums shrink-0">৳ ১,৩৯০</span>
+              </div>
+
+              <p class="font-body text-body-md text-primary-container">
+                সাধারণ ডেলিভারি চার্জ: ঢাকায় ৳ ৬০, ঢাকার বাইরে ৳ ১১০। ক্যাশ অন ডেলিভারি সুবিধা রয়েছে।
+              </p>
+            </div>
+
+            <!-- WhatsApp Ordering CTA -->
+            <a href="https://wa.me/8801700000000?text=Hello%20Mellow%20Hive%2C%20I%20would%20like%20to%20order%20honey." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm self-start px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-highlight text-on-highlight font-body text-label-lg font-semibold transition-transform duration-state-change hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+              <span>হোয়াটসঅ্যাপে অর্ডার করুন</span>
+            </a>
+          </div>
+
+          <!-- Right: Order Form -->
+          <div class="reveal-right lg:col-span-7 bg-surface text-on-surface rounded-xl p-gutter-lg md:p-gutter-2xl shadow-xl">
+            <form id="order-form" class="flex flex-col gap-gutter-md" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-title-md text-on-surface">নাম</span>
+                  <input id="order-name" type="text" required placeholder="আপনার পূর্ণ নাম" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-title-md text-on-surface">মোবাইল নম্বর</span>
+                  <input id="order-phone" type="tel" inputmode="numeric" required placeholder="01XXXXXXXXX" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-label text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-title-md text-on-surface">ঠিকানা</span>
+                <input id="order-address" type="text" required placeholder="বাসা, রোড, এলাকা ও জেলা" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              </label>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-title-md text-on-surface">পণ্যের ধরন</span>
+                  <select id="order-product" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                    <option value="Sundarbans Honey">Sundarbans Honey (সুন্দরবন)</option>
+                    <option value="Mustard Flower Honey">Mustard Flower Honey (সরিষা ফুল)</option>
+                    <option value="Black Seed Flower Honey">Black Seed Flower Honey (কালোজিরা)</option>
+                    <option value="Litchi Flower Honey">Litchi Flower Honey (লিচু ফুল)</option>
+                    <option value="Combo Pack">২ × ৫০০ গ্রাম কম্বো প্যাক</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-title-md text-on-surface">পরিমাণ</span>
+                  <select id="order-qty" class="w-full min-h-[48px] rounded-md border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                    <option value="২৫০ গ্রাম (১ জার)">২৫০ গ্রাম (১ জার)</option>
+                    <option value="৫০০ গ্রাম (১ জার)" selected>৫০০ গ্রাম (১ জার)</option>
+                    <option value="১ কেজি (১ জার)">১ কেজি (১ জার)</option>
+                    <option value="২ × ৫০০ গ্রাম">২ × ৫০০ গ্রাম</option>
+                  </select>
+                </label>
+              </div>
+
+              <button type="submit" class="btn-shimmer mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm w-full min-h-[52px] px-gutter-xl py-gutter-md rounded-full bg-accent text-on-accent font-body text-title-md font-bold shadow-md transition-transform duration-state-change hover:scale-[1.02] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+                <span>অর্ডার নিশ্চিত করুন</span>
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+              </button>
+
+              <p id="order-feedback" role="status" class="hidden rounded-md bg-secondary-container text-on-secondary-container px-gutter-md py-gutter-sm font-body text-body-md">
+                ধন্যবাদ! আপনার অর্ডার অনুরোধটি গ্রহণ করা হয়েছে। আমাদের প্রতিনিধি শীঘ্রই কল করে নিশ্চিত করবেন।
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ — MODERN ACCORDION -->
+    <section id="faq" class="py-section-sm md:py-section-lg bg-surface">
+      <div class="max-w-3xl lg:max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg">
+        <div class="text-center mb-gutter-2xl reveal-up">
+          <span class="font-label text-label-sm uppercase tracking-widest text-primary">FAQ</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mt-gutter-xs">সাধারণ জিজ্ঞাসা</h2>
+        </div>
+
+        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-md">
+          <details name="faq-group" open class="reveal-up stagger-1 group rounded-lg bg-surface-container-lowest border border-outline-variant/50 px-gutter-md sm:px-gutter-lg py-gutter-sm sm:py-gutter-md transition-shadow duration-state-change hover:shadow-md">
+            <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none select-none min-h-[48px] py-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">মধুর উৎস কোথায়?</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="pt-gutter-sm pb-gutter-xs">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">আমাদের মধু বাংলাদেশের সুন্দরবনের ম্যানগ্রোভ বনাঞ্চল এবং মৌসুমি সরিষা, কালোজিরা ও লিচু বাগান থেকে সরাসরি অভিজ্ঞ সংগ্রাহকদের মাধ্যমে সংগ্রহ করা হয়।</p>
+            </div>
+          </details>
+
+          <details name="faq-group" class="reveal-up stagger-2 group rounded-lg bg-surface-container-lowest border border-outline-variant/50 px-gutter-md sm:px-gutter-lg py-gutter-sm sm:py-gutter-md transition-shadow duration-state-change hover:shadow-md">
+            <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none select-none min-h-[48px] py-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">কী কী ধরনের মধু পাওয়া যায়?</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="pt-gutter-sm pb-gutter-xs">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">বর্তমানে চারটি সিঙ্গেল-অরিজিন মধু পাওয়া যাচ্ছে: সুন্দরবনের মধু, সরিষা ফুলের মধু, কালোজিরা ফুলের মধু এবং লিচু ফুলের মধু।</p>
+            </div>
+          </details>
+
+          <details name="faq-group" class="reveal-up stagger-3 group rounded-lg bg-surface-container-lowest border border-outline-variant/50 px-gutter-md sm:px-gutter-lg py-gutter-sm sm:py-gutter-md transition-shadow duration-state-change hover:shadow-md">
+            <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none select-none min-h-[48px] py-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">কীভাবে সংরক্ষণ করতে হবে?</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="pt-gutter-sm pb-gutter-xs">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">সরাসরি রোদ থেকে দূরে সাধারণ কক্ষ তাপমাত্রায় শুকনো ও মুখ বন্ধ কাঁচের জারে সংরক্ষণ করুন। ফ্রিজে রাখার প্রয়োজন নেই।</p>
+            </div>
+          </details>
+
+          <details name="faq-group" class="reveal-up stagger-4 group rounded-lg bg-surface-container-lowest border border-outline-variant/50 px-gutter-md sm:px-gutter-lg py-gutter-sm sm:py-gutter-md transition-shadow duration-state-change hover:shadow-md">
+            <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none select-none min-h-[48px] py-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">অর্ডার করলে কতদিনে ডেলিভারি পাব?</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="pt-gutter-sm pb-gutter-xs">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">ঢাকার ভেতরে সাধারণত ২৪ থেকে ৪৮ ঘণ্টার মধ্যে এবং ঢাকার বাইরে ২ থেকে ৪ কর্মদিবসের মধ্যে ডেলিভারি পৌঁছায়।</p>
+            </div>
+          </details>
+
+          <details name="faq-group" class="reveal-up stagger-5 group rounded-lg bg-surface-container-lowest border border-outline-variant/50 px-gutter-md sm:px-gutter-lg py-gutter-sm sm:py-gutter-md transition-shadow duration-state-change hover:shadow-md">
+            <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none select-none min-h-[48px] py-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">পেমেন্ট কীভাবে করব?</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="pt-gutter-sm pb-gutter-xs">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">পণ্য হাতে পেয়ে ক্যাশ অন ডেলিভারিতে অথবা বিকাশ ও নগদের মাধ্যমে সহজেই পেমেন্ট করতে পারবেন।</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. FOOTER — DEEP TEAL WITH SUBTLE HONEYCOMB PATTERN -->
+  <footer class="relative bg-primary text-on-primary pt-section-sm pb-24 md:pb-section-sm overflow-hidden">
+    <!-- Subtle Honeycomb SVG Background Pattern -->
+    <svg class="hive-drift pointer-events-none absolute -inset-12 w-[calc(100%+6rem)] h-[calc(100%+6rem)] opacity-10" aria-hidden="true">
+      <defs>
+        <pattern id="hive-pattern" width="56" height="48" patternUnits="userSpaceOnUse">
+          <polygon points="28,2 52,15 52,35 28,46 4,35 4,15" fill="none" stroke="#F5D77E" stroke-width="1"></polygon>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#hive-pattern)"></rect>
+    </svg>
+
+    <div class="relative z-10 max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-2xl border-b border-on-primary/15">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M18 3L30 10V24L18 31L6 24V10L18 3Z" fill="#F5D77E"></path>
+              <path d="M18 10C18 10 22.5 14.5 22.5 18.2C22.5 20.8 20.5 23 18 23C15.5 23 13.5 20.8 13.5 18.2C13.5 14.5 18 10 18 10Z" fill="#174C45"></path>
+            </svg>
+            <span class="font-label text-title-lg font-extrabold tracking-tight text-on-primary">MELLOW HIVE • মেলো হাইভ</span>
+          </div>
+          <p class="font-body text-body-md text-primary-container max-w-sm">
+            বিশ্বস্ত উৎস থেকে সংগৃহীত খাঁটি বাংলাদেশি ফুলের মধু—স্বচ্ছতা ও যত্নে আপনার প্রতিদিনের সঙ্গী।
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-wider text-highlight mb-gutter-xs">Quick Links</span>
+          <a href="#collection" class="font-label text-body-md text-on-primary hover:text-highlight min-h-[44px] inline-flex items-center self-start">Our Honey</a>
+          <a href="#origin" class="font-label text-body-md text-on-primary hover:text-highlight min-h-[44px] inline-flex items-center self-start">Story</a>
+          <a href="#why" class="font-label text-body-md text-on-primary hover:text-highlight min-h-[44px] inline-flex items-center self-start">Quality</a>
+          <a href="#faq" class="font-label text-body-md text-on-primary hover:text-highlight min-h-[44px] inline-flex items-center self-start">FAQ</a>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-wider text-highlight">Contact &amp; WhatsApp</span>
+          <p class="font-label text-body-md text-on-primary tabular-nums">+880 1700-000000</p>
+          <p class="font-label text-body-md text-primary-container">hello@mellowhive.bd</p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#order" class="font-label text-label-sm text-highlight underline underline-offset-4 min-h-[44px] inline-flex items-center">Facebook</a>
+            <a href="#order" class="font-label text-label-sm text-highlight underline underline-offset-4 min-h-[44px] inline-flex items-center">Instagram</a>
+            <a href="#order" class="font-label text-label-sm text-highlight underline underline-offset-4 min-h-[44px] inline-flex items-center">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-primary-container font-label text-label-sm">
+        <p>© 2026 MELLOW HIVE. All rights reserved.</p>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md sm:gap-gutter-lg">
+          <a href="#faq" class="hover:text-on-primary min-h-[44px] inline-flex items-center">Delivery Policy</a>
+          <a href="#faq" class="hover:text-on-primary min-h-[44px] inline-flex items-center">Return Policy</a>
+          <a href="#faq" class="hover:text-on-primary min-h-[44px] inline-flex items-center">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 14. STICKY MOBILE BOTTOM ORDER CTA -->
+  <div class="md:hidden fixed bottom-4 inset-x-4 z-40">
+    <a href="#order" class="flex items-center justify-between gap-gutter-md w-full min-h-[48px] rounded-full bg-accent text-on-accent px-gutter-lg py-gutter-sm shadow-xl border border-on-accent/10">
+      <span class="font-body text-title-md font-bold">পছন্দের মধু অর্ডার করুন</span>
+      <span class="inline-flex items-center gap-1 font-label text-label-lg font-bold">
+        <span>অর্ডার</span>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+      </span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 1. Scroll progress bar, header compaction, active nav & subtle parallax
+      const scrollProgress = document.getElementById('scroll-progress');
+      const navPill = document.getElementById('nav-pill');
+      const heroBg = document.getElementById('hero-parallax-bg');
+      const expImg = document.getElementById('experience-img');
+      const navLinks = document.querySelectorAll('header nav a[href^="#"]');
+      const navSections = Array.from(navLinks)
+        .map((a) => document.querySelector(a.getAttribute('href')))
+        .filter(Boolean);
+
+      function handleScroll() {
+        const y = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (scrollProgress && docHeight > 0) {
+          scrollProgress.style.transform = `scaleX(${Math.min(1, Math.max(0, y / docHeight))})`;
+        }
+        if (navPill) {
+          navPill.style.transform = y > 40 ? 'scale(0.97)' : 'scale(1)';
+          navPill.classList.toggle('shadow-xl', y > 40);
+        }
+        if (!prefersReduced) {
+          if (heroBg && y < 900) {
+            heroBg.style.transform = `translateY(${y * 0.14}px)`;
+          }
+          if (expImg) {
+            const rect = expImg.getBoundingClientRect();
+            if (rect.top < window.innerHeight && rect.bottom > 0) {
+              const progress = 1 - Math.max(0, Math.min(1, rect.top / window.innerHeight));
+              expImg.style.transform = `scale(${1 + progress * 0.08})`;
+            }
+          }
+        }
+        let currentId = '';
+        navSections.forEach((sec) => {
+          if (y >= sec.offsetTop - 220) {
+            currentId = '#' + sec.id;
+          }
+        });
+        navLinks.forEach((a) => {
+          a.classList.toggle('is-active', a.getAttribute('href') === currentId);
+        });
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      // 1b. Subtle desktop mouse parallax on hero jar
+      const heroSection = document.getElementById('hero');
+      const heroJarTilt = document.getElementById('hero-jar-tilt');
+      if (!prefersReduced && heroSection && heroJarTilt && window.matchMedia('(pointer: fine)').matches) {
+        heroSection.addEventListener('mousemove', (e) => {
+          const rect = heroSection.getBoundingClientRect();
+          const relX = (e.clientX - rect.left) / rect.width - 0.5;
+          const relY = (e.clientY - rect.top) / rect.height - 0.5;
+          heroJarTilt.style.transform = `perspective(900px) rotateY(${relX * 7}deg) rotateX(${-relY * 5}deg) translate3d(${relX * 10}px, ${relY * 8}px, 0)`;
+        }, { passive: true });
+        heroSection.addEventListener('mouseleave', () => {
+          heroJarTilt.style.transform = 'perspective(900px) rotateY(0deg) rotateX(0deg) translate3d(0, 0, 0)';
+        });
+      }
+
+      // 2. IntersectionObserver for scroll reveals (all directional & scale variants)
+      const revealEls = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-scale, .origin-scene');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14 });
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // 3. Interactive Honey Collection Showcase (local bundled images)
+      const products = [
+        {
+          name: 'Sundarbans Honey',
+          bn: 'সুন্দরবনের প্রাকৃতিক মধু',
+          source: 'Sundarbans Mangrove Forest',
+          taste: 'গভীর অ্যাম্বার রঙ, ম্যানগ্রোভ ফুলের হালকা বুনো ঘ্রাণ এবং মসৃণ তরল টেক্সচার।',
+          weight: '২৫০ গ্রাম / ৫০০ গ্রাম / ১ কেজি',
+          price: '৳ ৮৫০',
+          img: 'images/image_3.png'
+        },
+        {
+          name: 'Mustard Flower Honey',
+          bn: 'সরিষা ফুলের মধু',
+          source: 'Winter Mustard Fields',
+          taste: 'হালকা সোনালি রঙ, কোমল মিষ্টি স্বাদ এবং প্রাকৃতিকভাবে জমে যাওয়া ক্রিমি টেক্সচার।',
+          weight: '২৫০ গ্রাম / ৫০০ গ্রাম / ১ কেজি',
+          price: '৳ ৬২০',
+          img: 'images/image_4.png'
+        },
+        {
+          name: 'Black Seed Flower Honey',
+          bn: 'কালোজিরা ফুলের মধু',
+          source: 'Black Seed Blossoms',
+          taste: 'গাঢ় রঙ, কালোজিরা ফুলের অনন্য ভেষজ ঘ্রাণ ও সমৃদ্ধ গভীর স্বাদ।',
+          weight: '২৫০ গ্রাম / ৫০০ গ্রাম / ১ কেজি',
+          price: '৳ ৯৫০',
+          img: 'images/image_5.png'
+        },
+        {
+          name: 'Litchi Flower Honey',
+          bn: 'লিচু ফুলের মধু',
+          source: 'Seasonal Litchi Orchards',
+          taste: 'স্বচ্ছ সোনালি আভা, ফলের মতো স্নিগ্ধ সুবাস ও হালকা মিষ্টতা।',
+          weight: '২৫০ গ্রাম / ৫০০ গ্রাম / ১ কেজি',
+          price: '৳ ৬৮০',
+          img: 'images/image_6.png'
+        }
+      ];
+
+      let activeIdx = 0;
+      let swapTimer = null;
+      const tabs = document.querySelectorAll('.product-tab');
+      const spotlightImg = document.getElementById('spotlight-img');
+      const spotlightInfo = document.getElementById('spotlight-info');
+      const spotlightName = document.getElementById('spotlight-name');
+      const spotlightBn = document.getElementById('spotlight-bn');
+      const spotlightSource = document.getElementById('spotlight-source');
+      const spotlightTaste = document.getElementById('spotlight-taste');
+      const spotlightWeight = document.getElementById('spotlight-weight');
+      const spotlightPrice = document.getElementById('spotlight-price');
+      const spotlightBtn = document.getElementById('spotlight-order-btn');
+
+      function selectProduct(idx) {
+        activeIdx = (idx + products.length) % products.length;
+        const p = products[activeIdx];
+        if (swapTimer) clearTimeout(swapTimer);
+        spotlightImg.classList.add('is-swapping');
+        spotlightInfo.classList.add('is-swapping');
+        swapTimer = setTimeout(() => {
+          spotlightImg.src = p.img;
+          spotlightImg.alt = p.name;
+          spotlightName.textContent = p.name;
+          spotlightBn.textContent = p.bn;
+          spotlightSource.textContent = p.source;
+          spotlightTaste.textContent = p.taste;
+          spotlightWeight.textContent = p.weight;
+          spotlightPrice.textContent = p.price;
+          spotlightBtn.dataset.product = p.name;
+          requestAnimationFrame(() => {
+            spotlightImg.classList.remove('is-swapping');
+            spotlightInfo.classList.remove('is-swapping');
+          });
+        }, 160);
+
+        tabs.forEach((t, i) => {
+          const isSel = i === activeIdx;
+          t.setAttribute('aria-selected', isSel ? 'true' : 'false');
+          t.classList.toggle('border-2', isSel);
+          t.classList.toggle('border-primary', isSel);
+          t.classList.toggle('bg-surface-container-lowest', isSel);
+          t.classList.toggle('shadow-sm', isSel);
+          t.classList.toggle('bg-surface-container-low', !isSel);
+          t.classList.toggle('border', !isSel);
+          t.classList.toggle('border-outline-variant/50', !isSel);
+        });
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => selectProduct(Number(tab.dataset.index)));
+      });
+      document.getElementById('carousel-prev')?.addEventListener('click', () => selectProduct(activeIdx - 1));
+      document.getElementById('carousel-next')?.addEventListener('click', () => selectProduct(activeIdx + 1));
+
+      // Drag-to-scroll on product rail
+      const rail = document.getElementById('product-rail');
+      let isDown = false, startX = 0, scrollLeft = 0;
+      rail?.addEventListener('mousedown', (e) => {
+        isDown = true;
+        startX = e.pageX - rail.offsetLeft;
+        scrollLeft = rail.scrollLeft;
+      });
+      window.addEventListener('mouseup', () => { isDown = false; });
+      rail?.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - rail.offsetLeft;
+        rail.scrollLeft = scrollLeft - (x - startX) * 1.4;
+      });
+
+      function popBagBadge() {
+        if (!bagCount) return;
+        bagCount.classList.remove('hidden', 'animate-badge-pop');
+        void bagCount.offsetWidth;
+        bagCount.classList.add('animate-badge-pop');
+      }
+
+      // Order button selects product & scrolls to form
+      const orderProductSelect = document.getElementById('order-product');
+      const bagCount = document.getElementById('bag-count');
+      spotlightBtn?.addEventListener('click', () => {
+        if (orderProductSelect) {
+          orderProductSelect.value = spotlightBtn.dataset.product;
+        }
+        popBagBadge();
+        document.getElementById('order')?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+      });
+
+      // 4. Origin storytelling indicator sync (click + scroll)
+      const originTrack = document.getElementById('origin-track');
+      const originInds = document.querySelectorAll('.origin-ind');
+      const originScenes = document.querySelectorAll('.origin-scene');
+
+      function setOriginIndicator(idx) {
+        originInds.forEach((b, i) => {
+          b.classList.toggle('bg-primary', i === idx);
+          b.classList.toggle('text-on-primary', i === idx);
+          b.classList.toggle('bg-surface-container-lowest', i !== idx);
+          b.classList.toggle('text-on-surface-variant', i !== idx);
+        });
+      }
+
+      originInds.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.scene);
+          const target = originTrack?.querySelector(`[data-scene-idx="${idx}"]`);
+          target?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+          setOriginIndicator(idx);
+        });
+      });
+
+      if (originTrack && 'IntersectionObserver' in window) {
+        const sceneIO = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && entry.intersectionRatio >= 0.55) {
+              setOriginIndicator(Number(entry.target.dataset.sceneIdx));
+            }
+          });
+        }, { root: originTrack, threshold: 0.55 });
+        originScenes.forEach((scene) => sceneIO.observe(scene));
+      }
+
+      // 5. Reviews slider controls
+      const reviewsSlider = document.getElementById('reviews-slider');
+      document.getElementById('review-prev')?.addEventListener('click', () => {
+        reviewsSlider?.scrollBy({ left: -340, behavior: prefersReduced ? 'auto' : 'smooth' });
+      });
+      document.getElementById('review-next')?.addEventListener('click', () => {
+        reviewsSlider?.scrollBy({ left: 340, behavior: prefersReduced ? 'auto' : 'smooth' });
+      });
+
+      // 6. Order form validation & animated submit feedback
+      const orderForm = document.getElementById('order-form');
+      const orderFeedback = document.getElementById('order-feedback');
+      orderForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById('order-name');
+        const phoneInput = document.getElementById('order-phone');
+        const addressInput = document.getElementById('order-address');
+        const isValid = nameInput?.value.trim() && phoneInput?.value.trim() && addressInput?.value.trim();
+
+        if (!orderFeedback) return;
+        orderFeedback.classList.remove('hidden', 'feedback-enter', 'bg-secondary-container', 'text-on-secondary-container', 'bg-error/10', 'text-error');
+        void orderFeedback.offsetWidth;
+
+        if (!isValid) {
+          orderFeedback.textContent = 'অনুগ্রহ করে আপনার নাম, মোবাইল নম্বর এবং ঠিকানা সঠিকভাবে পূরণ করুন।';
+          orderFeedback.classList.add('bg-error/10', 'text-error', 'feedback-enter');
+          return;
+        }
+
+        orderFeedback.textContent = 'ধন্যবাদ! আপনার অর্ডার অনুরোধটি গ্রহণ করা হয়েছে। আমাদের প্রতিনিধি শীঘ্রই কল করে নিশ্চিত করবেন।';
+        orderFeedback.classList.add('bg-secondary-container', 'text-on-secondary-container', 'feedback-enter');
+        popBagBadge();
+        orderForm.reset();
+      });
+    })();
+  </script>
+
+
+</body></html>
