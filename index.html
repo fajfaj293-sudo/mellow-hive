@@ -473,6 +473,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       will-change: transform;
     }
 
+    /* Better cross-browser horizontal overflow protection (incl. iOS Safari) */
+    html, body {
+      overflow-x: clip;
+    }
+
     /* Hide scrollbar for horizontal rails */
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -498,18 +503,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <div id="scroll-progress" aria-hidden="true"></div>
 
   <!-- 2. FLOATING PILL HEADER -->
-  <header id="site-header" class="fixed top-4 inset-x-0 z-50 px-gutter-md md:px-gutter-xl pointer-events-none header-enter">
-    <div id="nav-pill" class="pointer-events-auto max-w-6xl mx-auto rounded-full bg-surface/90 backdrop-blur-md border border-primary/10 shadow-lg px-gutter-md md:px-gutter-lg py-gutter-sm transition-transform duration-state-change flex items-center justify-between gap-gutter-md">
+  <header id="site-header" class="fixed top-4 inset-x-0 z-50 px-3 sm:px-gutter-md md:px-gutter-xl pointer-events-none header-enter">
+    <div id="nav-pill" class="pointer-events-auto max-w-6xl mx-auto rounded-full bg-surface/90 backdrop-blur-md border border-primary/10 shadow-lg px-3 sm:px-gutter-md md:px-gutter-lg py-gutter-sm transition-transform duration-state-change flex items-center justify-between gap-2 sm:gap-gutter-md">
       <!-- Left: Custom Logo -->
-      <a href="#hero" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full pr-gutter-xs" aria-label="MELLOW HIVE Home">
-        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0 transition-transform duration-state-change group-hover:scale-105">
+      <a href="#hero" class="flex items-center gap-1.5 sm:gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full pr-gutter-xs min-w-0 shrink" aria-label="MELLOW HIVE Home">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0 w-7 h-7 sm:w-[34px] sm:h-[34px] transition-transform duration-state-change group-hover:scale-105">
           <path d="M18 3L30 10V24L18 31L6 24V10L18 3Z" fill="#174C45"></path>
           <path d="M18 9C18 9 23.5 14.2 23.5 18.5C23.5 21.5376 21.0376 24 18 24C14.9624 24 12.5 21.5376 12.5 18.5C12.5 14.2 18 9 18 9Z" fill="#F5D77E"></path>
           <circle cx="16.5" cy="17.5" r="1.5" fill="#174C45"></circle>
         </svg>
-        <div class="flex flex-col leading-none">
-          <span class="font-label text-label-lg font-extrabold tracking-tight text-primary">MELLOW HIVE</span>
-          <span class="font-body text-label-sm text-on-surface-variant">মেলো হাইভ</span>
+        <div class="flex flex-col leading-none min-w-0">
+          <span class="font-label text-[13px] sm:text-label-lg font-extrabold tracking-tight text-primary whitespace-nowrap">MELLOW HIVE</span>
+          <span class="font-body text-[11px] sm:text-label-sm text-on-surface-variant whitespace-nowrap">মেলো হাইভ</span>
         </div>
       </a>
 
@@ -522,19 +527,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </nav>
 
       <!-- Right: Shopping Bag & CTA -->
-      <div class="flex items-center gap-gutter-sm">
-        <a href="#order" aria-label="অর্ডার ব্যাগ দেখুন" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-primary border border-outline-variant/60 transition-transform duration-state-change hover:bg-secondary-container hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+      <div class="flex items-center gap-1.5 sm:gap-gutter-sm shrink-0">
+        <a href="#order" aria-label="অর্ডার ব্যাগ দেখুন" class="relative inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-surface-container-lowest text-primary border border-outline-variant/60 transition-transform duration-state-change hover:bg-secondary-container hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+          <span class="material-symbols-outlined text-[19px] sm:text-[20px]" aria-hidden="true">shopping_bag</span>
           <span id="bag-count" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-accent text-on-accent font-label text-label-sm flex items-center justify-center tabular-nums">1</span>
         </a>
-        <a href="#order" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="btn-shimmer inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md md:px-gutter-lg py-gutter-sm rounded-full bg-accent text-on-accent font-body text-label-lg font-semibold transition-transform duration-state-change hover:scale-[1.03] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+        <a href="#order" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="btn-shimmer inline-flex items-center justify-center gap-gutter-xs min-h-[40px] sm:min-h-[44px] px-3 sm:px-gutter-md md:px-gutter-lg py-1.5 sm:py-gutter-sm rounded-full bg-accent text-on-accent font-body text-[13px] sm:text-label-lg font-semibold whitespace-nowrap shrink-0 transition-transform duration-state-change hover:scale-[1.03] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
           <span data-design-text-token="label-lg">অর্ডার করুন</span>
         </a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main class="overflow-x-clip">
     <!-- 3. HERO — IMMERSIVE BOTANICAL COMPOSITION -->
     <section id="hero" class="relative pt-24 pb-gutter-2xl md:pt-24 lg:pt-24 md:pb-section-sm overflow-hidden">
       <!-- Parallax Honeycomb Background Shapes -->
@@ -694,7 +699,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Interactive Spotlight Stage + Draggable Horizontal Strip -->
-        <div class="reveal-scale grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-2xl border border-outline-variant/50 shadow-sm mb-gutter-xl">
+        <div class="reveal-scale grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center bg-surface-container-lowest rounded-xl p-gutter-md sm:p-gutter-lg md:p-gutter-2xl border border-outline-variant/50 shadow-sm mb-gutter-xl">
           <div class="lg:col-span-6 overflow-hidden rounded-lg bg-surface-container">
             <img id="spotlight-img" src="images/image_3.png" alt="Sundarbans Honey" class="w-full h-72 sm:h-96 object-cover transition-transform duration-surface-enter hover:scale-105">
           </div>
@@ -869,7 +874,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section class="relative py-section-sm md:py-section-lg bg-surface-container-low overflow-hidden">
       <div class="max-w-6xl xl:max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg">
         <div class="reveal-scale relative rounded-xl overflow-hidden shadow-xl">
-          <img id="experience-img" src="images/image_10.png" alt="সকালের নাস্তায় রুটি ও ফলের ওপর সোনালি মধু ঢালা হচ্ছে" loading="lazy" class="w-full h-[380px] sm:h-[440px] md:h-[520px] lg:h-[580px] object-cover transition-transform duration-surface-enter">
+          <img id="experience-img" src="images/image_10.png" alt="সকালের নাস্তায় রুটি ও ফলের ওপর সোনালি মধু ঢালা হচ্ছে" loading="lazy" class="w-full h-[260px] sm:h-[380px] md:h-[520px] lg:h-[580px] object-cover transition-transform duration-surface-enter">
           <!-- Scrim for guaranteed AA text contrast -->
           <div class="absolute inset-0 bg-gradient-to-t from-deep-forest via-deep-forest/80 to-deep-forest/20" aria-hidden="true"></div>
 
@@ -906,8 +911,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </div>
 
-        <div id="reviews-slider" class="flex gap-gutter-lg overflow-x-auto no-scrollbar snap-x snap-mandatory pb-gutter-sm">
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-1 snap-start shrink-0 w-80 sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
+        <div id="reviews-slider" class="flex gap-gutter-md sm:gap-gutter-lg overflow-x-auto no-scrollbar snap-x snap-mandatory pb-gutter-sm">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-1 snap-start shrink-0 w-[min(84vw,20rem)] sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-md sm:p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
             <div>
               <div class="flex items-center gap-1 text-accent mb-gutter-sm" aria-label="৫ স্টার রেটিং">
                 <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
@@ -924,7 +929,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </footer>
           </article>
 
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-2 snap-start shrink-0 w-80 sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-2 snap-start shrink-0 w-[min(84vw,20rem)] sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-md sm:p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
             <div>
               <div class="flex items-center gap-1 text-accent mb-gutter-sm" aria-label="৫ স্টার রেটিং">
                 <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
@@ -941,7 +946,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </footer>
           </article>
 
-          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-3 snap-start shrink-0 w-80 sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="review-card stagger-3 snap-start shrink-0 w-[min(84vw,20rem)] sm:w-96 bg-surface-container-lowest rounded-lg p-gutter-md sm:p-gutter-lg border border-outline-variant/40 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-state-change flex flex-col justify-between gap-gutter-md reveal-up">
             <div>
               <div class="flex items-center gap-1 text-accent mb-gutter-sm" aria-label="৫ স্টার রেটিং">
                 <span class="star-icon material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
@@ -990,7 +995,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
               </div>
 
-              <div class="animate-bundle-glow rounded-lg bg-accent text-on-accent p-gutter-md flex items-center justify-between gap-gutter-md transition-transform duration-state-change hover:scale-[1.02]">
+              <div class="animate-bundle-glow rounded-lg bg-accent text-on-accent p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md transition-transform duration-state-change hover:scale-[1.02]">
                 <div>
                   <span class="block font-label text-label-sm uppercase tracking-wider font-bold">Bundle Offer</span>
                   <span class="block font-body text-title-md font-semibold">২ × ৫০০ গ্রাম কম্বো প্যাক — ডেলিভারি চার্জ ফ্রি</span>
@@ -1131,7 +1136,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </main>
 
   <!-- 12. FOOTER — DEEP TEAL WITH SUBTLE HONEYCOMB PATTERN -->
-  <footer class="relative bg-primary text-on-primary pt-section-sm pb-24 md:pb-section-sm overflow-hidden">
+  <footer class="relative bg-primary text-on-primary pt-section-sm pb-28 md:pb-section-sm overflow-hidden">
     <!-- Subtle Honeycomb SVG Background Pattern -->
     <svg class="hive-drift pointer-events-none absolute -inset-12 w-[calc(100%+6rem)] h-[calc(100%+6rem)] opacity-10" aria-hidden="true">
       <defs>
@@ -1189,8 +1194,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </footer>
 
   <!-- 14. STICKY MOBILE BOTTOM ORDER CTA -->
-  <div class="md:hidden fixed bottom-4 inset-x-4 z-40">
-    <a href="#order" class="flex items-center justify-between gap-gutter-md w-full min-h-[48px] rounded-full bg-accent text-on-accent px-gutter-lg py-gutter-sm shadow-xl border border-on-accent/10">
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2 pointer-events-none">
+    <a href="#order" class="pointer-events-auto flex items-center justify-between gap-gutter-md w-full min-h-[48px] rounded-full bg-accent text-on-accent px-gutter-lg py-gutter-sm shadow-xl border border-on-accent/10">
       <span class="font-body text-title-md font-bold">পছন্দের মধু অর্ডার করুন</span>
       <span class="inline-flex items-center gap-1 font-label text-label-lg font-bold">
         <span>অর্ডার</span>
